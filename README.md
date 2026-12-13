@@ -3,7 +3,7 @@
 - **Student:** Deependra Pandey
 - **Roll No.:** RJIT26CSE041 (CSE-A, S. No. 41)
 - **Semester:** Sem-I (July–Dec 2026)
-- **Institute:** Rustamji Institute of Technology (RJIT), Tekanpur, Gwalior (RGPV Bhopal)
+- **Institute:** Rustamji Institute of Technology (RJIT), Tekanpur, Gwalior
 - **Faculty:** Dr. Namita Saxena
 - **Submission Date:** 15th Dec 2026
 
